@@ -835,3 +835,71 @@
 1763647671: New client connected from 172.19.0.13:46318 as pub_sensor-002_c77 (p2, c1, k60).
 1763647743: New client connected from ::ffff:172.19.0.1:62072 as web_monitor_817a82 (p2, c1, k60).
 1763647922: Client lock_coordinator_69088c closed its connection.
+1763755631: mosquitto version 2.0.22 starting
+1763755631: Config loaded from /mosquitto/config/mosquitto.conf.
+1763755631: Opening ipv4 listen socket on port 1883.
+1763755631: Opening ipv6 listen socket on port 1883.
+1763755631: Opening websockets listen socket on port 9001.
+1763755631: mosquitto version 2.0.22 running
+1763755635: New connection from 172.18.0.4:56142 on port 1883.
+1763755635: New client connected from 172.18.0.4:56142 as mqttjs_71d43d9b (p2, c1, k60).
+1763755635: New connection from 172.18.0.6:59170 on port 1883.
+1763755635: New client connected from 172.18.0.6:59170 as unicast_sensor-001_910b22 (p2, c1, k60).
+1763755635: New connection from 172.18.0.5:52668 on port 1883.
+1763755635: New client connected from 172.18.0.5:52668 as mqttjs_05bb8509 (p2, c1, k60).
+1763755636: New connection from 172.18.0.8:37666 on port 1883.
+1763755636: New client connected from 172.18.0.8:37666 as mqttjs_1d5f17b1 (p2, c1, k60).
+1763755636: New connection from 172.18.0.10:43882 on port 1883.
+1763755636: New client connected from 172.18.0.10:43882 as lock_coordinator_7a781c (p2, c1, k60).
+1763755636: New connection from 172.18.0.7:47326 on port 1883.
+1763755636: New client connected from 172.18.0.7:47326 as persistence_sub_5ccaa2 (p2, c1, k60).
+1763755637: New connection from 172.18.0.11:59600 on port 1883.
+1763755637: New client connected from 172.18.0.11:59600 as time_server_01 (p2, c1, k60).
+1763755638: New connection from 172.18.0.13:55420 on port 1883.
+1763755638: New client connected from 172.18.0.13:55420 as pub_sensor-002_744 (p2, c1, k60).
+1763755638: New connection from 172.18.0.12:58472 on port 1883.
+1763755638: New client connected from 172.18.0.12:58472 as pub_sensor-001_61a (p2, c1, k60).
+1763757434: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1763763513: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1763765316: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1763767936: New connection from 172.18.0.1:36312 on port 1883.
+1763767936: New client connected from 172.18.0.1:36312 as AvHNS (p1, c1, k10).
+1763767936: Client AvHNS disconnected.
+1763767936: New connection from 172.18.0.1:36328 on port 1883.
+1763767936: New client connected from 172.18.0.1:36328 as AvHNS (p2, c1, k10).
+1763767936: Client AvHNS disconnected.
+1763767936: New connection from 172.18.0.1:36340 on port 1883.
+1763767936: New client connected from 172.18.0.1:36340 as AvHNS (p5, c1, k10).
+1763767936: Client AvHNS disconnected.
+1763767939: New connection from 172.18.0.1:37086 on port 1883.
+1763767939: New client connected from 172.18.0.1:37086 as AvHNS (p5, c1, k13).
+1763767951: Client AvHNS disconnected.
+1763772750: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1763774587: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1763775684: Client mqttjs_71d43d9b closed its connection.
+1763775684: Client mqttjs_05bb8509 closed its connection.
+1763775684: Client mqttjs_1d5f17b1 closed its connection.
+1763775684: Client pub_sensor-002_744 closed its connection.
+1763775684: Client lock_coordinator_7a781c closed its connection.
+1763775684: Client persistence_sub_5ccaa2 closed its connection.
+1763775684: Client unicast_sensor-001_910b22 closed its connection.
+1763775684: Client pub_sensor-001_61a closed its connection.
+1763776388: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1763778049: New client connected from ::ffff:172.18.0.1:36896 as web_monitor_748078 (p2, c1, k60).
+1763778189: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1763778189: Client web_monitor_748078 closed its connection.
+1763778190: New client connected from ::ffff:172.18.0.1:56508 as web_monitor_83618f (p2, c1, k60).
+1763778684: Client web_monitor_83618f closed its connection.
+1763778686: New client connected from ::ffff:172.18.0.1:49572 as web_monitor_277580 (p2, c1, k60).
+1763778716: Client web_monitor_277580 closed its connection.
+1763778716: New client connected from ::ffff:172.18.0.1:47556 as web_monitor_5d5bea (p2, c1, k60).
+1763778775: Client web_monitor_5d5bea closed its connection.
+1763778776: New client connected from ::ffff:172.18.0.1:60804 as web_monitor_08cae2 (p2, c1, k60).
+1763778791: Client web_monitor_08cae2 closed its connection.
+1763778791: New client connected from ::ffff:172.18.0.1:34918 as web_monitor_2d8af1 (p2, c1, k60).
+1763778830: Client web_monitor_2d8af1 closed its connection.
+1763778831: New client connected from ::ffff:172.18.0.1:42184 as web_monitor_124bbb (p2, c1, k60).
+1763778915: Client web_monitor_124bbb closed its connection.
+1763778916: New client connected from ::ffff:172.18.0.1:39328 as web_monitor_7cef92 (p2, c1, k60).
+1763778939: Client web_monitor_7cef92 closed its connection.
+1763778939: New client connected from ::ffff:172.18.0.1:44392 as web_monitor_771d07 (p2, c1, k60).
